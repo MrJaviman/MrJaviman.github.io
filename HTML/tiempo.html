@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estación metereológica</title>
+    <meta name="Proyecto" content="Proyectito to flama">
+    <link rel="stylesheet" href="../CSS/reset.css">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="icon" href="https://pics.freeicons.io/uploads/icons/png/13096605741643968791-512.png" type="image/x-icon">   
+</head>
+
+<body>
+    <header class="header">
+       <nav class="nav">
+         <ul class="nav-list">
+            <li><a href="../index.html"><img src="https://res.cloudinary.com/ukkgmy2j/image/upload/v1796367423/icono_casa_inteligente.png" alt="icono con forma de casa"></a></li>
+            <li><a href="./reloj.html"><img src="https://res.cloudinary.com/ukkgmy2j/image/upload/v1796367424/icono_reloj_alarma.png" alt="icono con forma de reloj"></a></li>
+            <li><a href="./enlaces.html"><img src="https://res.cloudinary.com/ukkgmy2j/image/upload/v1796367423/icono_enlace_web.png" alt="icono con forma de enlace"></a></li>
+            <li><a href="./tiempo.html"><img src="https://res.cloudinary.com/ukkgmy2j/image/upload/v1796367423/icono_clima.png" alt="icono con forma de sol y nube"></a></li>
+            <li><a href="./contraseña.html"><img src="https://res.cloudinary.com/ukkgmy2j/image/upload/v1796367423/icono_candado_seguridad.png" alt="icono con forma de candado"></a></li>
+        </ul>
+       </nav>
+    </header>
+
+    <main class="mainSolo">
+         <section class="ctn-weatherSolo">
+            <div id="currentWeather" class="currentWeather"> 
+                <h2>Madrid / Spain</h2>
+                <p>Partly Cloudy</p>
+                <div class="current-data">
+                    <div class="current-grades">
+                        <img class="weather-icon" src="http://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Partly Cloudy">
+                        <div>3.8<img class= 'grades-icon' src="https://res.cloudinary.com/ukkgmy2j/image/upload/v1797013988/termometro.png" alt="grados"></div>
+                    </div>
+                        <ul>
+                            <li>Precipitaciones: 0%</li>
+                            <li>Humedad: 88%</li>
+                            <li>Viento: 6.5 Km/h</li>
+                        </ul>
+                </div>
+            </div>
+
+                <ul id="forecastWeather" class="forecastWeather">
+                    
+                </ul>
+            </section>
+    </main>
+    <script src="../JS/main.js"></script>
+    <script src="../JS/tiempo.js"></script>
+
+</body>
+</html>

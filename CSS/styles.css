@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech&display=swap');
+
+* {
+  font-family: 'Share Tech', sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  color: #f1f5f9;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+  background-color: #0f172a;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  transition: background-image 0.6s ease-in-out;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.75rem 1rem;
+}
+
+.nav-list img {
+  width: 44px;
+  height: 44px;
+}
+
+.nav-list img:hover {
+  transform: scale(1.2);
+}
+
+main {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+main > section {
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  padding: 1rem;
+}
+
+.ctn-clock,
+.ctn-weather,
+.ctn-password {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ctn-links {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ctn-clock,
+.ctn-clockSolo {
+  text-align: center;
+}
+
+.contadorHora {
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+.contadorFecha {
+  font-size: 1.2rem;
+  color: #cbd5e1;
+}
+
+.fraseReloj {
+  font-size: 1.05rem;
+}
+
+.mainSolo h1 {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+input,
+button {
+  padding: 0.45rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  background-color: transparent;
+  color: #f8fafc;
+  text-shadow: none;
+}
+
+input {
+  width: 100%;
+  max-width: 260px;
+}
+
+input::placeholder {
+  color: #cbd5e1;
+}
+
+button {
+  cursor: pointer;
+}
+
+.passwordFeed {
+  min-height: 1.5rem;
+  font-size: 1.2rem;
+  color: #7dd3fc;
+}
+
+input:focus {
+  outline: none;
+  border-color: #7dd3fc;
+}
+
+.btnEnlaces {
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.btnEnlaces:hover {
+  border-color: #7dd3fc;
+  background-color: rgba(125, 211, 252, 0.15);
+}
+
+.enlacesList {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.enlacesList li {
+  display: flex;
+  align-items: center;
+  background-color: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(203, 213, 225, 0.45);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.enlacesList li:hover {
+  border-color: #7dd3fc;
+  transform: translateY(-2px);
+}
+
+.enlacesList a {
+  flex: 1;
+  padding: 0.45rem 0.75rem;
+  color: #f8fafc;
+  text-decoration: none;
+  text-shadow: none;
+}
+
+.enlacesList a:hover {
+  color: #7dd3fc;
+}
+
+.btnEliminar {
+  border: none;
+  border-left: 1px solid rgba(203, 213, 225, 0.25);
+  border-radius: 0;
+  padding: 0.45rem 0.65rem;
+  color: #cbd5e1;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.btnEliminar:hover {
+  color: #f87171;
+  background-color: rgba(248, 113, 113, 0.15);
+}
+
+.currentWeather h2,
+.currentWeather > p {
+  margin: 0;
+}
+
+.currentWeather > p {
+  margin-bottom: 1rem;
+  color: #cbd5e1;
+}
+
+.current-data {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.current-grades {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.current-grades > div {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 2.25rem;
+}
+
+.current-grades > div img {
+  width: 22px;
+  height: 22px;
+}
+
+.current-grades > div .grades-icon {
+  width: 42px;
+  height: 42px;
+}
+
+.current-data ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: #cbd5e1;
+}
+
+.forecastWeather {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 0.5rem 0;
+  list-style: none;
+}
+
+.forecastWeather li {
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.forecastWeather li span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mainSolo {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+.mainSolo > section{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ctn-clockSolo .contadorHora {
+  font-size: 4.5rem;
+}
+
+@media (max-width: 768px) {
+  body {
+    height: auto;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+}

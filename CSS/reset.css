@@ -1,0 +1,110 @@
+/* 1. Box-sizing consistente en todos los elementos */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Eliminar márgenes por defecto (excepto diálogos nativos) */
+* {
+  margin: 0;
+}
+
+/* 3. Prevenir el reescalado automático de fuente en móviles (iOS/Android) */
+html {
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* 4. Altura mínima de pantalla y tipografía base legible */
+body {
+  min-height: 100dvh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  list-style: none;
+}
+
+/* 5. Hacer que los elementos multimedia se adapten al contenedor */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 6. Heredar tipografía en controles de formulario */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* 7. Evitar desbordamientos de texto largos */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* 8. Mejorar el salto de línea en títulos y párrafos (navegadores modernos) */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+  line-height: 1.2;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* 9. Quitar viñetas solo cuando las listas tienen role="list" (preserva accesibilidad en Safari/VoiceOver) */
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+  padding: 0;
+}
+
+/* 10. Tablas limpias */
+table {
+  border-collapse: collapse;
+}
+
+/* 11. Espaciado al navegar a anclas (#id) */
+:target {
+  scroll-margin-block: 5ex;
+}
+
+/* 12. Crear contexto de apilamiento raíz para frameworks (React, Vue, etc.) */
+#root,
+#__next {
+  isolation: isolate;
+}
+
+/* 13. Respetar la preferencia de movimiento reducido del usuario */
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
